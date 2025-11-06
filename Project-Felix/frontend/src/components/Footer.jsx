@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="bg-blue-900 text-white pt-12 pb-8 mt-20">
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10 text-left">
 
-        {/* Brand / Logo */}
+       
         <div>
           <h2 className="text-2xl font-extrabold text-blue-300 mb-3">Learnify</h2>
           <p className="text-blue-200 text-sm leading-relaxed">
@@ -13,7 +13,7 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Quick Links */}
+        
         <div>
           <h3 className="text-lg font-semibold text-blue-200 mb-3">Quick Links</h3>
           <ul className="space-y-2 text-sm">
@@ -24,7 +24,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Resources */}
+        
         <div>
           <h3 className="text-lg font-semibold text-blue-200 mb-3">Resources</h3>
           <ul className="space-y-2 text-sm">
@@ -35,7 +35,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Contact / Social */}
+        
         <div>
           <h3 className="text-lg font-semibold text-blue-200 mb-3">Connect</h3>
           <p className="text-sm text-blue-200 mb-2">Email: info@learnify.com</p>
@@ -48,10 +48,10 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Divider */}
+      
       <div className="border-t border-blue-800 mt-10"></div>
 
-      {/* Bottom Line */}
+      
       <div className="text-center text-sm text-blue-300 mt-6">
         © {new Date().getFullYear()} <span className="font-semibold text-white">Learnify</span> — Built with ❤️ using React + Tailwind CSS
       </div>
