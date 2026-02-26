@@ -17,7 +17,11 @@ export default function CourseCard({ title, level, desc, image }) {
       <div className="group bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 hover:border-blue-500 hover:shadow-2xl transition-all duration-300">
         
         {/* 🖼️ Course Image */}
-        <img
+        <img height={192} width={384}
+          src={image}
+          alt={title}
+          className="w-full h-80 object-cover"
+          //
           src= "https://static.vecteezy.com/system/resources/previews/000/444/997/original/e-learning-icons-flat-vector.jpg"
           // alt={title}
           // className="w-full h-48 object-cover"

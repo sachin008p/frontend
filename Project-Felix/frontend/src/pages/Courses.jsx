@@ -1,6 +1,8 @@
 import CourseCard from "../components/CourseCard";
 
 export default function Courses() {
+
+  // 🔹 Course data
   const courseData = [
     {
       title: "React Basics",
@@ -19,14 +21,26 @@ export default function Courses() {
     },
   ];
 
+  // 🔹 Additional function
+  const handleCourseClick = (title) => {
+    alert(`You selected ${title}`);
+  };
+
   return (
-    <section className="py-24 px-6 bg-gray-50 text-center">
-      <h2 className="text-4xl font-bold mb-12 text-blue-700">
+    <section className="py-20 px-4 sm:px-8 bg-orange-400">
+      {/* Heading */}
+      <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 text-black-800">
         Our Featured Courses
       </h2>
-      <div className="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+      {/* Courses Grid */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
         {courseData.map((course, i) => (
-          <CourseCard key={i} {...course} />
+          <CourseCard
+            key={i}
+            {...course}
+            onClick={() => handleCourseClick(course.title)}
+          />
         ))}
       </div>
     </section>
